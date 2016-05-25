@@ -10,6 +10,7 @@ cd C:\Documents and Settings\XXXX\Desktop - takes you to desktop<br>
 **dir /p** - Displays long lists of files and folders per "pages" slow<br>
 **dir /?** - Shows commands for folders and subfolders in the current folder/directory<br>
 **mkdir** - Creates new folder<br>
+**rmdir** - Deletes folder<br>
 **cls** - Clears screen<br>
 **del** - Delete<br>
 <p>
